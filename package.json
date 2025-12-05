@@ -1,0 +1,23 @@
+{
+  "name": "behavioral-analytics-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for behavioral analytics proctoring system",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "python -m http.server 3000 --directory src",
+    "build": "webpack",
+    "dev": "webpack-dev-server"
+  },
+  "devDependencies": {
+    "html-webpack-plugin": "^5.5.3",
+    "stylelint": "^16.26.1",
+    "stylelint-config-standard": "^39.0.1",
+    "stylelint-order": "^7.0.0",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

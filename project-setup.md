@@ -9,6 +9,14 @@ cd BehavioralProctoringMVP
 cd backend
 pip install -r requirements.txt
 python app.py
+  
+Note: To avoid editor/language-server (Pylance) errors for imports like "scikit-learn" or "joblib", create and activate a Python virtual environment and install the dependencies before opening your editor:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
 
 # Frontend (new terminal)
 cd frontend
